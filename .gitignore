@@ -1,0 +1,13 @@
+# Dataset and large files
+data/
+*.pt
+*.pth
+
+# Python environment and cache
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
