@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+src/floodseg/__init__.py
+src/floodseg.egg-info/PKG-INFO
+src/floodseg.egg-info/SOURCES.txt
+src/floodseg.egg-info/dependency_links.txt
+src/floodseg.egg-info/top_level.txt
