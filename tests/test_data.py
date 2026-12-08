@@ -64,4 +64,9 @@ def test_filtered_condition_loads():
     ds = Sen1Floods11("bolivia", condition="lee5")
     assert ds.s1_dir == s1_dir_for("lee5")
     item = ds[0]
-    assert item["image"].shape == (2, 512, 512) and torch.isfinite(item["image"]).all()        
+    assert item["image"].shape == (2, 512, 512) and torch.isfinite(item["image"]).all() 
+
+def test_random_crop():
+    item = Sen1Floods11("train", crop=256)[0]
+    assert item["image"].shape == (2, 256, 256)
+    assert item["label"].shape == (256, 256)           

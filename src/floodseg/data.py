@@ -73,11 +73,12 @@ def load_band_stats(path):
 class Sen1Floods11(Dataset):
     """One item = {'image': (2, 512, 512) float tensor, 'label': (512, 512) long tensor, 'chip_id': str}."""
 
-    def __init__(self, split, condition="none", augment=False):
+    def __init__(self, split, condition="none", augment=False, crop=None):
         self.chip_ids = read_split(split)
         self.condition = condition
         self.s1_dir = s1_dir_for(condition)
         self.augment = augment
+        self.crop = crop  # e.g. 256: random crop of crop x crop pixels (training only)
         # statistics of THIS condition's training chips (filtering shifts the values)
         self.low, self.high, self.mean, self.std = load_band_stats(STATS_DIR / f"{condition}.json")
 
@@ -102,6 +103,8 @@ class Sen1Floods11(Dataset):
         # 4. Replace missing values by 0 (the band mean after standardising)
         image[:, missing] = 0.0
 
+        if self.crop:
+            image, label = self._random_crop(image, label, self.crop)
         if self.augment:
             image, label = self._augment(image, label)
 
@@ -110,6 +113,14 @@ class Sen1Floods11(Dataset):
             "label": torch.from_numpy(label.copy()),
             "chip_id": chip_id,
         }
+
+    @staticmethod
+    def _random_crop(image, label, size):
+        """The same random size x size window from image and label."""
+        height, width = label.shape
+        y0 = int(torch.randint(0, height - size + 1, (1,)).item())
+        x0 = int(torch.randint(0, width - size + 1, (1,)).item())
+        return image[:, y0:y0 + size, x0:x0 + size], label[y0:y0 + size, x0:x0 + size]
 
     @staticmethod
     def _augment(image, label):
