@@ -60,6 +60,16 @@ def bilateral(band_db, size=5, sigma_db=3.0):
     return cv2.bilateralFilter(band_db.astype(np.float32), d=size,
                                sigmaColor=sigma_db, sigmaSpace=(size - 1) / 4)
 
+# Experimental conditions: name -> (filter, window size)
+CONDITIONS = {
+    "none": ("none", None),
+    "lee5": ("lee", 5),
+    "median5": ("median", 5),
+    "gaussian5": ("gaussian", 5),
+    "bilateral5": ("bilateral", 5),
+    "lee3": ("lee", 3),
+    "lee7": ("lee", 7),
+}
 
 FILTERS = {"lee": lee, "median": median, "gaussian": gaussian, "bilateral": bilateral}
 DOMAIN = {"lee": "linear", "median": "linear", "gaussian": "linear", "bilateral": "db"}

@@ -5,9 +5,10 @@ import pytest
 import rasterio
 import torch
 
-from floodseg.data import IGNORE_INDEX, S1_DIR, Sen1Floods11
+from floodseg.data import IGNORE_INDEX, S1_DIR, STATS_DIR, Sen1Floods11, s1_dir_for
 
-pytestmark = pytest.mark.skipif(not S1_DIR.exists(), reason="dataset not downloaded")
+pytestmark = pytest.mark.skipif(not (STATS_DIR / "none.json").exists(),
+                                reason="run scripts/make_filtered.py first")
 
 
 def test_split_sizes():
@@ -56,3 +57,11 @@ def test_augmentation_moves_image_and_label_together():
                     assert torch.equal(label, aug["label"])
                     matched = True
         assert matched
+
+def test_filtered_condition_loads():
+    if not (STATS_DIR / "lee5.json").exists():
+        pytest.skip("lee5 not generated")
+    ds = Sen1Floods11("bolivia", condition="lee5")
+    assert ds.s1_dir == s1_dir_for("lee5")
+    item = ds[0]
+    assert item["image"].shape == (2, 512, 512) and torch.isfinite(item["image"]).all()        
