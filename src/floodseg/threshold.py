@@ -25,7 +25,8 @@ def otsu_threshold(values, bins=256):
 def best_threshold(values, is_water, bins=512):
     """Supervised: the threshold with the highest water IoU on the given (training) pixels.
 
-    Not a realistic method, but the best any single threshold can do: an upper bound.
+    The best single threshold for the TRAINING pixels. On other flood events it is no longer
+    optimal, because water can look different there (cross-event shift).
     """
     edges = np.histogram_bin_edges(values, bins=bins)
     hist_water, _ = np.histogram(values[is_water], bins=edges)
