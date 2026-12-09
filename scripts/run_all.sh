@@ -8,7 +8,7 @@ set -euo pipefail
 CONDITIONS="none lee5 median5 gaussian5 bilateral5 lee3 lee7"
 mkdir -p results/logs
 
-for seed in 0 1 2; do
+ffor seed in 0 1 2 3 4; do
   for condition in $CONDITIONS; do
     if [ -f "results/runs/${condition}_seed${seed}/metrics.json" ]; then
       echo "skip: ${condition} seed ${seed} (already done)"
