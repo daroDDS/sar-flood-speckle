@@ -1,0 +1,38 @@
+bilateral5 seed 2 on mps | 1,942,450 parameters
+epoch   1 | loss 1.2092 | val IoU 0.5911 |  15.1 s  *
+epoch   2 | loss 1.0881 | val IoU 0.5638 |  14.1 s
+epoch   3 | loss 0.9371 | val IoU 0.5746 |  14.2 s
+epoch   4 | loss 0.8695 | val IoU 0.5686 |  14.1 s
+epoch   5 | loss 0.7581 | val IoU 0.5876 |  14.2 s
+epoch   6 | loss 0.8155 | val IoU 0.5881 |  14.2 s
+epoch   7 | loss 0.7931 | val IoU 0.5793 |  14.1 s
+epoch   8 | loss 0.7459 | val IoU 0.5707 |  14.1 s
+epoch   9 | loss 0.7811 | val IoU 0.2060 |  14.2 s
+epoch  10 | loss 0.7244 | val IoU 0.5582 |  14.2 s
+epoch  11 | loss 0.7465 | val IoU 0.5951 |  14.2 s  *
+epoch  12 | loss 0.6202 | val IoU 0.5606 |  14.1 s
+epoch  13 | loss 0.7187 | val IoU 0.5973 |  14.2 s  *
+epoch  14 | loss 0.6402 | val IoU 0.6077 |  14.2 s  *
+epoch  15 | loss 0.7186 | val IoU 0.5974 |  14.1 s
+epoch  16 | loss 0.7193 | val IoU 0.5449 |  14.2 s
+epoch  17 | loss 0.7164 | val IoU 0.6098 |  14.2 s  *
+epoch  18 | loss 0.6977 | val IoU 0.6118 |  14.2 s  *
+epoch  19 | loss 0.6855 | val IoU 0.5913 |  14.1 s
+epoch  20 | loss 0.7702 | val IoU 0.5790 |  14.2 s
+epoch  21 | loss 0.6493 | val IoU 0.5864 |  14.2 s
+epoch  22 | loss 0.6424 | val IoU 0.5663 |  14.2 s
+epoch  23 | loss 0.6945 | val IoU 0.5979 |  14.2 s
+epoch  24 | loss 0.6687 | val IoU 0.6075 |  14.2 s
+epoch  25 | loss 0.6900 | val IoU 0.6185 |  14.2 s  *
+epoch  26 | loss 0.7050 | val IoU 0.6083 |  14.2 s
+epoch  27 | loss 0.6093 | val IoU 0.5956 |  14.2 s
+epoch  28 | loss 0.6980 | val IoU 0.6166 |  14.2 s
+epoch  29 | loss 0.6260 | val IoU 0.6106 |  14.2 s
+epoch  30 | loss 0.6973 | val IoU 0.5950 |  14.2 s
+epoch  31 | loss 0.6315 | val IoU 0.6072 |  14.2 s
+epoch  32 | loss 0.6481 | val IoU 0.6162 |  14.2 s
+epoch  33 | loss 0.6135 | val IoU 0.6039 |  14.2 s
+epoch  34 | loss 0.6412 | val IoU 0.6004 |  14.2 s
+epoch  35 | loss 0.6506 | val IoU 0.5659 |  14.2 s
+Early stop: no improvement for 10 epochs.
+Best epoch 25 | valid IoU 0.619 F1 0.764 | test IoU 0.641 F1 0.781 | bolivia IoU 0.566 F1 0.723

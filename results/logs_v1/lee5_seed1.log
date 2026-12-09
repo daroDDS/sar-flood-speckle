@@ -1,0 +1,39 @@
+lee5 seed 1 on mps | 1,942,450 parameters
+epoch   1 | loss 1.2222 | val IoU 0.5425 |  15.1 s  *
+epoch   2 | loss 1.0334 | val IoU 0.5723 |  14.2 s  *
+epoch   3 | loss 0.9065 | val IoU 0.5762 |  14.2 s  *
+epoch   4 | loss 0.8227 | val IoU 0.6046 |  14.2 s  *
+epoch   5 | loss 0.7761 | val IoU 0.5740 |  14.1 s
+epoch   6 | loss 0.7136 | val IoU 0.5812 |  14.2 s
+epoch   7 | loss 0.7210 | val IoU 0.5938 |  14.1 s
+epoch   8 | loss 0.6797 | val IoU 0.5449 |  14.2 s
+epoch   9 | loss 0.7621 | val IoU 0.5944 |  14.1 s
+epoch  10 | loss 0.6895 | val IoU 0.6140 |  14.2 s  *
+epoch  11 | loss 0.6854 | val IoU 0.3984 |  14.2 s
+epoch  12 | loss 0.7562 | val IoU 0.5600 |  14.2 s
+epoch  13 | loss 0.7392 | val IoU 0.5516 |  14.2 s
+epoch  14 | loss 0.7354 | val IoU 0.5946 |  14.2 s
+epoch  15 | loss 0.7211 | val IoU 0.5744 |  14.2 s
+epoch  16 | loss 0.7820 | val IoU 0.6012 |  14.1 s
+epoch  17 | loss 0.6791 | val IoU 0.6008 |  14.2 s
+epoch  18 | loss 0.6650 | val IoU 0.6167 |  14.2 s  *
+epoch  19 | loss 0.6807 | val IoU 0.5489 |  14.1 s
+epoch  20 | loss 0.7195 | val IoU 0.6074 |  14.2 s
+epoch  21 | loss 0.6080 | val IoU 0.5606 |  14.2 s
+epoch  22 | loss 0.6453 | val IoU 0.5908 |  14.2 s
+epoch  23 | loss 0.7022 | val IoU 0.5859 |  14.2 s
+epoch  24 | loss 0.6872 | val IoU 0.5870 |  14.2 s
+epoch  25 | loss 0.6488 | val IoU 0.6003 |  14.2 s
+epoch  26 | loss 0.6427 | val IoU 0.6193 |  14.2 s  *
+epoch  27 | loss 0.5948 | val IoU 0.5960 |  14.2 s
+epoch  28 | loss 0.6461 | val IoU 0.5648 |  14.2 s
+epoch  29 | loss 0.6376 | val IoU 0.5711 |  14.2 s
+epoch  30 | loss 0.7034 | val IoU 0.5844 |  14.2 s
+epoch  31 | loss 0.7413 | val IoU 0.6005 |  14.2 s
+epoch  32 | loss 0.7240 | val IoU 0.5942 |  14.2 s
+epoch  33 | loss 0.7125 | val IoU 0.6101 |  14.2 s
+epoch  34 | loss 0.6731 | val IoU 0.6078 |  14.2 s
+epoch  35 | loss 0.6212 | val IoU 0.5988 |  14.2 s
+epoch  36 | loss 0.6616 | val IoU 0.5958 |  14.2 s
+Early stop: no improvement for 10 epochs.
+Best epoch 26 | valid IoU 0.619 F1 0.765 | test IoU 0.660 F1 0.795 | bolivia IoU 0.647 F1 0.786

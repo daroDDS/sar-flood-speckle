@@ -1,0 +1,14 @@
+median5 seed 2 on mps | 1,942,450 parameters
+epoch   1 | loss 1.2033 | val IoU 0.5711 |  15.1 s  *
+epoch   2 | loss 1.0812 | val IoU 0.5468 |  14.1 s
+epoch   3 | loss 0.9272 | val IoU 0.5670 |  14.2 s
+epoch   4 | loss 0.8657 | val IoU 0.5704 |  14.1 s
+epoch   5 | loss 0.7580 | val IoU 0.5494 |  14.2 s
+epoch   6 | loss 0.8349 | val IoU 0.5468 |  14.1 s
+epoch   7 | loss 0.8044 | val IoU 0.5677 |  14.2 s
+epoch   8 | loss 0.7449 | val IoU 0.5614 |  14.2 s
+epoch   9 | loss 0.8065 | val IoU 0.4502 |  14.2 s
+epoch  10 | loss 0.7258 | val IoU 0.5664 |  14.2 s
+epoch  11 | loss 0.7452 | val IoU 0.5636 |  14.2 s
+Early stop: no improvement for 10 epochs.
+Best epoch 1 | valid IoU 0.571 F1 0.727 | test IoU 0.617 F1 0.763 | bolivia IoU 0.638 F1 0.779

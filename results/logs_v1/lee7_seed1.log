@@ -1,0 +1,17 @@
+lee7 seed 1 on mps | 1,942,450 parameters
+epoch   1 | loss 1.2243 | val IoU 0.5384 |  15.1 s  *
+epoch   2 | loss 1.0386 | val IoU 0.5438 |  14.2 s  *
+epoch   3 | loss 0.9105 | val IoU 0.5970 |  14.2 s  *
+epoch   4 | loss 0.8277 | val IoU 0.6035 |  14.2 s  *
+epoch   5 | loss 0.7923 | val IoU 0.5923 |  14.1 s
+epoch   6 | loss 0.7356 | val IoU 0.5779 |  14.1 s
+epoch   7 | loss 0.7116 | val IoU 0.5708 |  14.2 s
+epoch   8 | loss 0.6968 | val IoU 0.6035 |  14.1 s
+epoch   9 | loss 0.7524 | val IoU 0.5700 |  14.2 s
+epoch  10 | loss 0.6892 | val IoU 0.5713 |  14.2 s
+epoch  11 | loss 0.6907 | val IoU 0.4463 |  14.2 s
+epoch  12 | loss 0.7509 | val IoU 0.5902 |  14.2 s
+epoch  13 | loss 0.7187 | val IoU 0.5842 |  14.2 s
+epoch  14 | loss 0.7146 | val IoU 0.5767 |  14.2 s
+Early stop: no improvement for 10 epochs.
+Best epoch 4 | valid IoU 0.603 F1 0.753 | test IoU 0.637 F1 0.778 | bolivia IoU 0.605 F1 0.754
