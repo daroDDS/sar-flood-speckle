@@ -32,8 +32,7 @@ def parse_args():
     p = argparse.ArgumentParser()
     p.add_argument("--condition", default="none")
     p.add_argument("--seed", type=int, default=0)
-    p.add_argument("--epochs", type=int, default=60, help="maximum number of epochs")
-    p.add_argument("--patience", type=int, default=10, help="stop after this many epochs without improvement")
+    p.add_argument("--epochs", type=int, default=50, help="number of epochs (fixed training budget)")
     p.add_argument("--batch-size", type=int, default=8)
     p.add_argument("--crop", type=int, default=256, help="random training crop size")
     p.add_argument("--lr", type=float, default=1e-3)
@@ -73,6 +72,8 @@ def main():
 
     model = UNet().to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=1e-4)
+    # Learning rate decreases smoothly from lr to 0 over the run (cosine curve)
+    scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=args.epochs)
     print(f"{args.condition} seed {args.seed} on {device} | "
           f"{sum(p.numel() for p in model.parameters()):,} parameters")
 
@@ -88,6 +89,7 @@ def main():
             loss.backward()
             optimizer.step()
             losses.append(loss.item())
+        scheduler.step()    
 
         val = evaluate(model, eval_loaders["valid"], device)
         history.append({"epoch": epoch, "train_loss": float(np.mean(losses)),
@@ -98,9 +100,6 @@ def main():
             torch.save(model.state_dict(), run_dir / "best.pt")
         print(f"epoch {epoch:3d} | loss {history[-1]['train_loss']:.4f} | val IoU {val['iou']:.4f}"
               f" | {time.perf_counter() - start:5.1f} s{'  *' if improved else ''}")
-        if epoch - best_epoch >= args.patience:
-            print(f"Early stop: no improvement for {args.patience} epochs.")
-            break
 
     with open(run_dir / "history.csv", "w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(history[0]))
