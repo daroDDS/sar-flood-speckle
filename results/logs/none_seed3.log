@@ -1,0 +1,52 @@
+none seed 3 on mps | 1,942,450 parameters
+epoch   1 | loss 1.2251 | val IoU 0.5658 |  15.6 s  *
+epoch   2 | loss 1.0325 | val IoU 0.5180 |  14.1 s
+epoch   3 | loss 0.9615 | val IoU 0.5727 |  14.2 s  *
+epoch   4 | loss 0.8479 | val IoU 0.5835 |  14.2 s  *
+epoch   5 | loss 0.8239 | val IoU 0.5855 |  14.2 s  *
+epoch   6 | loss 0.7387 | val IoU 0.5418 |  14.1 s
+epoch   7 | loss 0.7115 | val IoU 0.6023 |  14.2 s  *
+epoch   8 | loss 0.7270 | val IoU 0.5897 |  14.2 s
+epoch   9 | loss 0.6841 | val IoU 0.6001 |  14.2 s
+epoch  10 | loss 0.6307 | val IoU 0.6093 |  14.4 s  *
+epoch  11 | loss 0.6578 | val IoU 0.5924 |  14.2 s
+epoch  12 | loss 0.6945 | val IoU 0.6233 |  14.2 s  *
+epoch  13 | loss 0.7313 | val IoU 0.5526 |  14.2 s
+epoch  14 | loss 0.7120 | val IoU 0.5805 |  14.2 s
+epoch  15 | loss 0.6474 | val IoU 0.6251 |  14.2 s  *
+epoch  16 | loss 0.6273 | val IoU 0.5964 |  14.2 s
+epoch  17 | loss 0.6782 | val IoU 0.6065 |  14.2 s
+epoch  18 | loss 0.7021 | val IoU 0.5578 |  14.2 s
+epoch  19 | loss 0.7354 | val IoU 0.5552 |  14.2 s
+epoch  20 | loss 0.6540 | val IoU 0.5701 |  14.2 s
+epoch  21 | loss 0.6454 | val IoU 0.6004 |  14.2 s
+epoch  22 | loss 0.6435 | val IoU 0.6120 |  14.2 s
+epoch  23 | loss 0.7246 | val IoU 0.6067 |  14.3 s
+epoch  24 | loss 0.6720 | val IoU 0.6075 |  14.2 s
+epoch  25 | loss 0.6428 | val IoU 0.5957 |  14.4 s
+epoch  26 | loss 0.6626 | val IoU 0.6194 |  14.2 s
+epoch  27 | loss 0.5525 | val IoU 0.6016 |  14.2 s
+epoch  28 | loss 0.6601 | val IoU 0.6006 |  14.2 s
+epoch  29 | loss 0.6047 | val IoU 0.5960 |  14.2 s
+epoch  30 | loss 0.6551 | val IoU 0.6161 |  14.2 s
+epoch  31 | loss 0.6794 | val IoU 0.6264 |  14.2 s  *
+epoch  32 | loss 0.6291 | val IoU 0.6012 |  14.2 s
+epoch  33 | loss 0.5690 | val IoU 0.6290 |  14.2 s  *
+epoch  34 | loss 0.6252 | val IoU 0.6105 |  14.2 s
+epoch  35 | loss 0.6173 | val IoU 0.5913 |  14.2 s
+epoch  36 | loss 0.6551 | val IoU 0.6183 |  14.2 s
+epoch  37 | loss 0.6258 | val IoU 0.6197 |  14.2 s
+epoch  38 | loss 0.5700 | val IoU 0.6147 |  14.2 s
+epoch  39 | loss 0.5514 | val IoU 0.6055 |  14.2 s
+epoch  40 | loss 0.6009 | val IoU 0.6105 |  14.2 s
+epoch  41 | loss 0.5928 | val IoU 0.6128 |  14.2 s
+epoch  42 | loss 0.5532 | val IoU 0.6084 |  14.2 s
+epoch  43 | loss 0.6047 | val IoU 0.6046 |  14.2 s
+epoch  44 | loss 0.5810 | val IoU 0.6046 |  14.2 s
+epoch  45 | loss 0.5480 | val IoU 0.6165 |  14.2 s
+epoch  46 | loss 0.5643 | val IoU 0.6067 |  14.2 s
+epoch  47 | loss 0.5624 | val IoU 0.6020 |  14.2 s
+epoch  48 | loss 0.5566 | val IoU 0.6083 |  14.2 s
+epoch  49 | loss 0.5478 | val IoU 0.6154 |  14.2 s
+epoch  50 | loss 0.5702 | val IoU 0.6120 |  14.2 s
+Best epoch 33 | valid IoU 0.629 F1 0.772 | test IoU 0.665 F1 0.799 | bolivia IoU 0.626 F1 0.770

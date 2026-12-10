@@ -1,0 +1,9 @@
+{
+  "condition": "none",
+  "seed": 4,
+  "epochs": 50,
+  "batch_size": 8,
+  "crop": 256,
+  "lr": 0.001,
+  "workers": 2
+}
