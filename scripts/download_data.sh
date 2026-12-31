@@ -9,7 +9,7 @@ set -euo pipefail
 BUCKET="gs://sen1floods11/v1.1"
 DEST="data/sen1floods11/v1.1"
 
-for folder in S1Hand LabelHand; do
+for folder in S1Hand LabelHand S1OtsuLabelHand; do
   mkdir -p "$DEST/data/flood_events/HandLabeled/$folder"
   gsutil -m rsync -r "$BUCKET/data/flood_events/HandLabeled/$folder" \
                      "$DEST/data/flood_events/HandLabeled/$folder"
