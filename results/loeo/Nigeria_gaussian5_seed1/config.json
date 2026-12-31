@@ -1,0 +1,13 @@
+{
+  "event": "Nigeria",
+  "condition": "gaussian5",
+  "seed": 1,
+  "epochs": 50,
+  "batch_size": 8,
+  "crop": 256,
+  "lr": 0.001,
+  "workers": 2,
+  "n_train": 242,
+  "n_valid": 85,
+  "n_held_out": 18
+}

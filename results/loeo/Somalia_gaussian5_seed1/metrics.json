@@ -1,0 +1,14 @@
+{
+  "event": "Somalia",
+  "condition": "gaussian5",
+  "seed": 1,
+  "best_epoch": 18,
+  "valid_iou": 0.6485125563018069,
+  "held_out": {
+    "iou": 0.22807582786326386,
+    "f1": 0.3714360672013133,
+    "precision": 0.2999644831418002,
+    "recall": 0.4876196519268641,
+    "accuracy": 0.8925572715460158
+  }
+}

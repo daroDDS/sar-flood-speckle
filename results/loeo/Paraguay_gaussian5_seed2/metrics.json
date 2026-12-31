@@ -1,0 +1,14 @@
+{
+  "event": "Paraguay",
+  "condition": "gaussian5",
+  "seed": 2,
+  "best_epoch": 42,
+  "valid_iou": 0.6477070598665484,
+  "held_out": {
+    "iou": 0.5868054824198474,
+    "f1": 0.7396060688232315,
+    "precision": 0.7570784913401208,
+    "recall": 0.7229219367676846,
+    "accuracy": 0.9587046071402816
+  }
+}

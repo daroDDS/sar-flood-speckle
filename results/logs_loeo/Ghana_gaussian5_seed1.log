@@ -1,0 +1,52 @@
+held out: Ghana | gaussian5 seed 1 on mps | 221 train, 78 valid, 53 held-out chips
+epoch   1 | loss 1.1707 | val IoU 0.5623 |  14.8 s  *
+epoch   2 | loss 0.9800 | val IoU 0.5837 |  13.9 s  *
+epoch   3 | loss 0.8807 | val IoU 0.5784 |  13.8 s
+epoch   4 | loss 0.7923 | val IoU 0.6129 |  13.9 s  *
+epoch   5 | loss 0.7375 | val IoU 0.5998 |  13.8 s
+epoch   6 | loss 0.7227 | val IoU 0.5045 |  13.8 s
+epoch   7 | loss 0.7331 | val IoU 0.6037 |  13.8 s
+epoch   8 | loss 0.7534 | val IoU 0.6170 |  13.9 s  *
+epoch   9 | loss 0.7329 | val IoU 0.6040 |  13.8 s
+epoch  10 | loss 0.7696 | val IoU 0.6163 |  13.8 s
+epoch  11 | loss 0.7353 | val IoU 0.6080 |  13.8 s
+epoch  12 | loss 0.7232 | val IoU 0.6290 |  13.9 s  *
+epoch  13 | loss 0.6431 | val IoU 0.6153 |  13.8 s
+epoch  14 | loss 0.6267 | val IoU 0.6405 |  13.9 s  *
+epoch  15 | loss 0.7255 | val IoU 0.5801 |  13.8 s
+epoch  16 | loss 0.7177 | val IoU 0.6182 |  13.8 s
+epoch  17 | loss 0.6229 | val IoU 0.6123 |  13.8 s
+epoch  18 | loss 0.6154 | val IoU 0.6173 |  13.8 s
+epoch  19 | loss 0.7391 | val IoU 0.6223 |  13.8 s
+epoch  20 | loss 0.6345 | val IoU 0.6313 |  13.8 s
+epoch  21 | loss 0.6517 | val IoU 0.6391 |  13.8 s
+epoch  22 | loss 0.6105 | val IoU 0.6513 |  13.9 s  *
+epoch  23 | loss 0.6047 | val IoU 0.6168 |  13.8 s
+epoch  24 | loss 0.5633 | val IoU 0.6304 |  13.8 s
+epoch  25 | loss 0.5465 | val IoU 0.6167 |  13.8 s
+epoch  26 | loss 0.5601 | val IoU 0.6204 |  13.8 s
+epoch  27 | loss 0.5652 | val IoU 0.6435 |  13.8 s
+epoch  28 | loss 0.6138 | val IoU 0.6349 |  13.8 s
+epoch  29 | loss 0.5394 | val IoU 0.6251 |  13.8 s
+epoch  30 | loss 0.6421 | val IoU 0.6317 |  13.9 s
+epoch  31 | loss 0.6147 | val IoU 0.6263 |  13.9 s
+epoch  32 | loss 0.6344 | val IoU 0.6228 |  13.9 s
+epoch  33 | loss 0.5869 | val IoU 0.6414 |  13.8 s
+epoch  34 | loss 0.6326 | val IoU 0.6517 |  13.9 s  *
+epoch  35 | loss 0.6418 | val IoU 0.6277 |  13.9 s
+epoch  36 | loss 0.5659 | val IoU 0.6392 |  13.9 s
+epoch  37 | loss 0.6272 | val IoU 0.6391 |  13.8 s
+epoch  38 | loss 0.5770 | val IoU 0.6246 |  13.9 s
+epoch  39 | loss 0.6096 | val IoU 0.6418 |  13.9 s
+epoch  40 | loss 0.6076 | val IoU 0.6429 |  13.9 s
+epoch  41 | loss 0.5641 | val IoU 0.6414 |  13.9 s
+epoch  42 | loss 0.5326 | val IoU 0.6392 |  13.9 s
+epoch  43 | loss 0.5482 | val IoU 0.6404 |  13.9 s
+epoch  44 | loss 0.4980 | val IoU 0.6365 |  13.9 s
+epoch  45 | loss 0.5761 | val IoU 0.6365 |  13.9 s
+epoch  46 | loss 0.5385 | val IoU 0.6397 |  13.9 s
+epoch  47 | loss 0.5677 | val IoU 0.6377 |  13.9 s
+epoch  48 | loss 0.5756 | val IoU 0.6354 |  13.9 s
+epoch  49 | loss 0.5916 | val IoU 0.6358 |  13.9 s
+epoch  50 | loss 0.4897 | val IoU 0.6319 |  13.8 s
+Best epoch 34 | valid IoU 0.652 | held-out Ghana IoU 0.484

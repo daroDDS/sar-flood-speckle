@@ -1,0 +1,52 @@
+held out: Pakistan | gaussian5 seed 1 on mps | 236 train, 83 valid, 28 held-out chips
+epoch   1 | loss 1.2345 | val IoU 0.5215 |  15.2 s  *
+epoch   2 | loss 1.0298 | val IoU 0.6002 |  14.1 s  *
+epoch   3 | loss 0.8961 | val IoU 0.6076 |  14.2 s  *
+epoch   4 | loss 0.8418 | val IoU 0.5727 |  14.1 s
+epoch   5 | loss 0.7895 | val IoU 0.5571 |  14.1 s
+epoch   6 | loss 0.7022 | val IoU 0.6039 |  14.1 s
+epoch   7 | loss 0.6638 | val IoU 0.1668 |  14.1 s
+epoch   8 | loss 0.7178 | val IoU 0.5943 |  14.2 s
+epoch   9 | loss 0.7454 | val IoU 0.6177 |  14.3 s  *
+epoch  10 | loss 0.7779 | val IoU 0.6032 |  14.1 s
+epoch  11 | loss 0.6456 | val IoU 0.6151 |  14.1 s
+epoch  12 | loss 0.6331 | val IoU 0.6324 |  14.4 s  *
+epoch  13 | loss 0.6848 | val IoU 0.5897 |  14.3 s
+epoch  14 | loss 0.7169 | val IoU 0.6125 |  14.2 s
+epoch  15 | loss 0.6953 | val IoU 0.6294 |  14.1 s
+epoch  16 | loss 0.6522 | val IoU 0.5918 |  14.1 s
+epoch  17 | loss 0.6250 | val IoU 0.6294 |  14.1 s
+epoch  18 | loss 0.5460 | val IoU 0.6432 |  14.2 s  *
+epoch  19 | loss 0.6277 | val IoU 0.5736 |  14.1 s
+epoch  20 | loss 0.6380 | val IoU 0.6257 |  14.1 s
+epoch  21 | loss 0.6268 | val IoU 0.6182 |  14.1 s
+epoch  22 | loss 0.5886 | val IoU 0.6332 |  14.1 s
+epoch  23 | loss 0.5884 | val IoU 0.6090 |  14.1 s
+epoch  24 | loss 0.5920 | val IoU 0.6185 |  14.1 s
+epoch  25 | loss 0.6375 | val IoU 0.5981 |  14.1 s
+epoch  26 | loss 0.6586 | val IoU 0.6312 |  14.1 s
+epoch  27 | loss 0.5621 | val IoU 0.5850 |  14.1 s
+epoch  28 | loss 0.5808 | val IoU 0.6354 |  14.1 s
+epoch  29 | loss 0.5784 | val IoU 0.5856 |  14.1 s
+epoch  30 | loss 0.6010 | val IoU 0.6253 |  14.1 s
+epoch  31 | loss 0.5727 | val IoU 0.6134 |  14.1 s
+epoch  32 | loss 0.5514 | val IoU 0.5812 |  14.2 s
+epoch  33 | loss 0.5305 | val IoU 0.6069 |  14.1 s
+epoch  34 | loss 0.6076 | val IoU 0.6335 |  14.1 s
+epoch  35 | loss 0.5623 | val IoU 0.5990 |  14.1 s
+epoch  36 | loss 0.5889 | val IoU 0.6163 |  14.2 s
+epoch  37 | loss 0.5949 | val IoU 0.6096 |  14.2 s
+epoch  38 | loss 0.5619 | val IoU 0.6261 |  14.4 s
+epoch  39 | loss 0.5026 | val IoU 0.5959 |  14.1 s
+epoch  40 | loss 0.5920 | val IoU 0.6047 |  14.1 s
+epoch  41 | loss 0.5234 | val IoU 0.5964 |  14.1 s
+epoch  42 | loss 0.6000 | val IoU 0.6135 |  14.1 s
+epoch  43 | loss 0.5408 | val IoU 0.6163 |  14.2 s
+epoch  44 | loss 0.5334 | val IoU 0.6089 |  14.1 s
+epoch  45 | loss 0.5189 | val IoU 0.6127 |  14.1 s
+epoch  46 | loss 0.5258 | val IoU 0.6006 |  14.1 s
+epoch  47 | loss 0.6070 | val IoU 0.6119 |  14.1 s
+epoch  48 | loss 0.5234 | val IoU 0.5947 |  14.1 s
+epoch  49 | loss 0.5607 | val IoU 0.6045 |  14.1 s
+epoch  50 | loss 0.5593 | val IoU 0.6033 |  14.1 s
+Best epoch 18 | valid IoU 0.643 | held-out Pakistan IoU 0.256

@@ -1,0 +1,13 @@
+{
+  "event": "Pakistan",
+  "condition": "none",
+  "seed": 1,
+  "epochs": 50,
+  "batch_size": 8,
+  "crop": 256,
+  "lr": 0.001,
+  "workers": 2,
+  "n_train": 236,
+  "n_valid": 83,
+  "n_held_out": 28
+}

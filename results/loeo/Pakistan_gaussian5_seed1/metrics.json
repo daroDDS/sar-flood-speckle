@@ -1,0 +1,14 @@
+{
+  "event": "Pakistan",
+  "condition": "gaussian5",
+  "seed": 1,
+  "best_epoch": 18,
+  "valid_iou": 0.643224022125642,
+  "held_out": {
+    "iou": 0.2557381157523238,
+    "f1": 0.4073112260339551,
+    "precision": 0.30507082201968144,
+    "recall": 0.6126239435187184,
+    "accuracy": 0.8663107423516452
+  }
+}

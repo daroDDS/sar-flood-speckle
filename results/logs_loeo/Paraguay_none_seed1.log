@@ -1,0 +1,52 @@
+held out: Paraguay | none seed 1 on mps | 213 train, 75 valid, 67 held-out chips
+epoch   1 | loss 1.2445 | val IoU 0.5216 |  14.8 s  *
+epoch   2 | loss 1.0802 | val IoU 0.5094 |  13.8 s
+epoch   3 | loss 0.9590 | val IoU 0.5756 |  13.8 s  *
+epoch   4 | loss 0.8866 | val IoU 0.5630 |  13.8 s
+epoch   5 | loss 0.8612 | val IoU 0.6008 |  13.9 s  *
+epoch   6 | loss 0.7883 | val IoU 0.6336 |  13.9 s  *
+epoch   7 | loss 0.7232 | val IoU 0.5962 |  13.8 s
+epoch   8 | loss 0.7077 | val IoU 0.5506 |  13.8 s
+epoch   9 | loss 0.7722 | val IoU 0.6078 |  13.8 s
+epoch  10 | loss 0.6713 | val IoU 0.5297 |  13.8 s
+epoch  11 | loss 0.7212 | val IoU 0.5896 |  13.8 s
+epoch  12 | loss 0.6798 | val IoU 0.6404 |  13.9 s  *
+epoch  13 | loss 0.6773 | val IoU 0.5450 |  13.9 s
+epoch  14 | loss 0.6742 | val IoU 0.5884 |  13.9 s
+epoch  15 | loss 0.7782 | val IoU 0.6169 |  13.8 s
+epoch  16 | loss 0.6936 | val IoU 0.6297 |  13.8 s
+epoch  17 | loss 0.6743 | val IoU 0.5356 |  13.8 s
+epoch  18 | loss 0.7435 | val IoU 0.5790 |  13.8 s
+epoch  19 | loss 0.7335 | val IoU 0.5946 |  13.8 s
+epoch  20 | loss 0.6596 | val IoU 0.6113 |  13.8 s
+epoch  21 | loss 0.7867 | val IoU 0.5992 |  13.8 s
+epoch  22 | loss 0.6874 | val IoU 0.6018 |  13.8 s
+epoch  23 | loss 0.6317 | val IoU 0.6222 |  13.9 s
+epoch  24 | loss 0.7105 | val IoU 0.6127 |  13.8 s
+epoch  25 | loss 0.6977 | val IoU 0.5893 |  13.8 s
+epoch  26 | loss 0.7228 | val IoU 0.6374 |  13.8 s
+epoch  27 | loss 0.7114 | val IoU 0.6437 |  13.9 s  *
+epoch  28 | loss 0.6238 | val IoU 0.6392 |  13.8 s
+epoch  29 | loss 0.6360 | val IoU 0.6370 |  13.8 s
+epoch  30 | loss 0.6522 | val IoU 0.6304 |  13.8 s
+epoch  31 | loss 0.6940 | val IoU 0.6364 |  13.8 s
+epoch  32 | loss 0.6221 | val IoU 0.6245 |  13.8 s
+epoch  33 | loss 0.6690 | val IoU 0.6308 |  13.8 s
+epoch  34 | loss 0.6996 | val IoU 0.6026 |  13.8 s
+epoch  35 | loss 0.6350 | val IoU 0.6403 |  13.8 s
+epoch  36 | loss 0.6464 | val IoU 0.6464 |  13.9 s  *
+epoch  37 | loss 0.6085 | val IoU 0.6130 |  13.8 s
+epoch  38 | loss 0.5803 | val IoU 0.6402 |  13.8 s
+epoch  39 | loss 0.6123 | val IoU 0.6394 |  13.9 s
+epoch  40 | loss 0.5712 | val IoU 0.6428 |  13.8 s
+epoch  41 | loss 0.6499 | val IoU 0.6399 |  13.8 s
+epoch  42 | loss 0.5656 | val IoU 0.6344 |  13.8 s
+epoch  43 | loss 0.5868 | val IoU 0.6402 |  13.8 s
+epoch  44 | loss 0.5905 | val IoU 0.6402 |  13.8 s
+epoch  45 | loss 0.5650 | val IoU 0.6419 |  13.8 s
+epoch  46 | loss 0.5767 | val IoU 0.6416 |  13.8 s
+epoch  47 | loss 0.5531 | val IoU 0.6376 |  13.9 s
+epoch  48 | loss 0.6381 | val IoU 0.6394 |  13.8 s
+epoch  49 | loss 0.5914 | val IoU 0.6332 |  13.8 s
+epoch  50 | loss 0.5956 | val IoU 0.6393 |  14.2 s
+Best epoch 36 | valid IoU 0.646 | held-out Paraguay IoU 0.500

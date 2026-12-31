@@ -1,0 +1,14 @@
+{
+  "event": "Nigeria",
+  "condition": "gaussian5",
+  "seed": 2,
+  "best_epoch": 41,
+  "valid_iou": 0.612033329250135,
+  "held_out": {
+    "iou": 0.7308781297176913,
+    "f1": 0.8445171467235519,
+    "precision": 0.9447625018776491,
+    "recall": 0.7635044340081724,
+    "accuracy": 0.9337572919708356
+  }
+}

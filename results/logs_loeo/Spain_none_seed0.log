@@ -1,0 +1,52 @@
+held out: Spain | none seed 0 on mps | 234 train, 83 valid, 30 held-out chips
+epoch   1 | loss 1.3261 | val IoU 0.3973 |  15.0 s  *
+epoch   2 | loss 1.1094 | val IoU 0.5235 |  14.0 s  *
+epoch   3 | loss 0.9763 | val IoU 0.5005 |  14.0 s
+epoch   4 | loss 0.9121 | val IoU 0.5488 |  14.1 s  *
+epoch   5 | loss 0.8314 | val IoU 0.5498 |  14.0 s  *
+epoch   6 | loss 0.7972 | val IoU 0.5488 |  14.0 s
+epoch   7 | loss 0.7767 | val IoU 0.5893 |  14.1 s  *
+epoch   8 | loss 0.7593 | val IoU 0.5872 |  14.0 s
+epoch   9 | loss 0.7688 | val IoU 0.5953 |  14.1 s  *
+epoch  10 | loss 0.7562 | val IoU 0.5859 |  14.0 s
+epoch  11 | loss 0.7077 | val IoU 0.5808 |  14.0 s
+epoch  12 | loss 0.6940 | val IoU 0.6037 |  14.1 s  *
+epoch  13 | loss 0.6705 | val IoU 0.6032 |  14.0 s
+epoch  14 | loss 0.6370 | val IoU 0.5890 |  14.0 s
+epoch  15 | loss 0.6877 | val IoU 0.5557 |  14.0 s
+epoch  16 | loss 0.6268 | val IoU 0.6049 |  14.1 s  *
+epoch  17 | loss 0.7028 | val IoU 0.5943 |  14.0 s
+epoch  18 | loss 0.5748 | val IoU 0.6063 |  14.1 s  *
+epoch  19 | loss 0.6064 | val IoU 0.6101 |  14.0 s  *
+epoch  20 | loss 0.6983 | val IoU 0.5386 |  14.0 s
+epoch  21 | loss 0.7212 | val IoU 0.5856 |  14.0 s
+epoch  22 | loss 0.7407 | val IoU 0.5815 |  14.0 s
+epoch  23 | loss 0.7522 | val IoU 0.5416 |  14.0 s
+epoch  24 | loss 0.6547 | val IoU 0.6110 |  14.1 s  *
+epoch  25 | loss 0.6744 | val IoU 0.6017 |  14.0 s
+epoch  26 | loss 0.6004 | val IoU 0.5853 |  14.0 s
+epoch  27 | loss 0.6808 | val IoU 0.6208 |  14.1 s  *
+epoch  28 | loss 0.6146 | val IoU 0.5661 |  14.0 s
+epoch  29 | loss 0.6001 | val IoU 0.6150 |  14.0 s
+epoch  30 | loss 0.6290 | val IoU 0.6161 |  14.0 s
+epoch  31 | loss 0.6585 | val IoU 0.6271 |  14.1 s  *
+epoch  32 | loss 0.6157 | val IoU 0.6201 |  14.0 s
+epoch  33 | loss 0.5994 | val IoU 0.5503 |  14.1 s
+epoch  34 | loss 0.6160 | val IoU 0.6121 |  14.0 s
+epoch  35 | loss 0.5917 | val IoU 0.6250 |  14.0 s
+epoch  36 | loss 0.5659 | val IoU 0.6113 |  14.0 s
+epoch  37 | loss 0.5737 | val IoU 0.6206 |  14.0 s
+epoch  38 | loss 0.6258 | val IoU 0.5616 |  14.0 s
+epoch  39 | loss 0.5890 | val IoU 0.6283 |  14.1 s  *
+epoch  40 | loss 0.6101 | val IoU 0.5720 |  14.0 s
+epoch  41 | loss 0.6168 | val IoU 0.5811 |  14.0 s
+epoch  42 | loss 0.6069 | val IoU 0.5943 |  14.1 s
+epoch  43 | loss 0.5079 | val IoU 0.6044 |  14.0 s
+epoch  44 | loss 0.5283 | val IoU 0.6032 |  14.0 s
+epoch  45 | loss 0.5796 | val IoU 0.6018 |  14.0 s
+epoch  46 | loss 0.5779 | val IoU 0.5942 |  14.0 s
+epoch  47 | loss 0.5549 | val IoU 0.5917 |  14.1 s
+epoch  48 | loss 0.6432 | val IoU 0.5914 |  14.0 s
+epoch  49 | loss 0.5659 | val IoU 0.6027 |  14.0 s
+epoch  50 | loss 0.5312 | val IoU 0.6026 |  14.0 s
+Best epoch 39 | valid IoU 0.628 | held-out Spain IoU 0.670

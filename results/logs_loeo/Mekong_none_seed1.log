@@ -1,0 +1,52 @@
+held out: Mekong | none seed 1 on mps | 234 train, 83 valid, 30 held-out chips
+epoch   1 | loss 1.2613 | val IoU 0.5095 |  15.0 s  *
+epoch   2 | loss 1.0765 | val IoU 0.5633 |  14.0 s  *
+epoch   3 | loss 0.9145 | val IoU 0.5360 |  14.0 s
+epoch   4 | loss 0.8594 | val IoU 0.5873 |  14.1 s  *
+epoch   5 | loss 0.8329 | val IoU 0.5796 |  14.0 s
+epoch   6 | loss 0.7977 | val IoU 0.5455 |  14.0 s
+epoch   7 | loss 0.8175 | val IoU 0.5717 |  14.0 s
+epoch   8 | loss 0.8010 | val IoU 0.5520 |  14.0 s
+epoch   9 | loss 0.7762 | val IoU 0.5863 |  14.0 s
+epoch  10 | loss 0.7557 | val IoU 0.5705 |  14.0 s
+epoch  11 | loss 0.7427 | val IoU 0.5836 |  14.0 s
+epoch  12 | loss 0.7260 | val IoU 0.5996 |  14.1 s  *
+epoch  13 | loss 0.7413 | val IoU 0.5600 |  14.0 s
+epoch  14 | loss 0.6928 | val IoU 0.5897 |  14.0 s
+epoch  15 | loss 0.6720 | val IoU 0.5904 |  14.0 s
+epoch  16 | loss 0.7089 | val IoU 0.5989 |  14.0 s
+epoch  17 | loss 0.7043 | val IoU 0.5930 |  14.0 s
+epoch  18 | loss 0.6927 | val IoU 0.5977 |  14.0 s
+epoch  19 | loss 0.6512 | val IoU 0.5854 |  14.0 s
+epoch  20 | loss 0.6186 | val IoU 0.5679 |  14.0 s
+epoch  21 | loss 0.7017 | val IoU 0.5755 |  14.0 s
+epoch  22 | loss 0.7099 | val IoU 0.5371 |  14.0 s
+epoch  23 | loss 0.5851 | val IoU 0.5535 |  14.0 s
+epoch  24 | loss 0.6938 | val IoU 0.5319 |  14.1 s
+epoch  25 | loss 0.7042 | val IoU 0.5755 |  14.0 s
+epoch  26 | loss 0.6783 | val IoU 0.5809 |  14.0 s
+epoch  27 | loss 0.7096 | val IoU 0.5779 |  14.0 s
+epoch  28 | loss 0.7120 | val IoU 0.5937 |  14.0 s
+epoch  29 | loss 0.7027 | val IoU 0.5789 |  14.0 s
+epoch  30 | loss 0.6021 | val IoU 0.6109 |  14.1 s  *
+epoch  31 | loss 0.7066 | val IoU 0.6047 |  14.0 s
+epoch  32 | loss 0.7067 | val IoU 0.5776 |  14.0 s
+epoch  33 | loss 0.6981 | val IoU 0.5762 |  14.0 s
+epoch  34 | loss 0.6576 | val IoU 0.6095 |  14.0 s
+epoch  35 | loss 0.6999 | val IoU 0.5822 |  14.1 s
+epoch  36 | loss 0.6395 | val IoU 0.5972 |  14.1 s
+epoch  37 | loss 0.6723 | val IoU 0.5946 |  14.0 s
+epoch  38 | loss 0.6639 | val IoU 0.5746 |  14.1 s
+epoch  39 | loss 0.6323 | val IoU 0.5906 |  14.0 s
+epoch  40 | loss 0.5875 | val IoU 0.5918 |  14.1 s
+epoch  41 | loss 0.6278 | val IoU 0.5778 |  14.0 s
+epoch  42 | loss 0.6449 | val IoU 0.6016 |  14.0 s
+epoch  43 | loss 0.5932 | val IoU 0.6001 |  14.1 s
+epoch  44 | loss 0.7511 | val IoU 0.5850 |  14.1 s
+epoch  45 | loss 0.6229 | val IoU 0.5968 |  14.0 s
+epoch  46 | loss 0.6827 | val IoU 0.5903 |  14.0 s
+epoch  47 | loss 0.6097 | val IoU 0.5899 |  14.0 s
+epoch  48 | loss 0.6332 | val IoU 0.5913 |  14.1 s
+epoch  49 | loss 0.5826 | val IoU 0.5870 |  14.0 s
+epoch  50 | loss 0.6795 | val IoU 0.5754 |  14.0 s
+Best epoch 30 | valid IoU 0.611 | held-out Mekong IoU 0.857

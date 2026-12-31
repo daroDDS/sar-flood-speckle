@@ -1,0 +1,52 @@
+held out: Somalia | none seed 2 on mps | 237 train, 84 valid, 26 held-out chips
+epoch   1 | loss 1.2490 | val IoU 0.5328 |  15.0 s  *
+epoch   2 | loss 1.0268 | val IoU 0.6065 |  14.1 s  *
+epoch   3 | loss 0.9319 | val IoU 0.6205 |  14.1 s  *
+epoch   4 | loss 0.8599 | val IoU 0.6231 |  14.1 s  *
+epoch   5 | loss 0.8018 | val IoU 0.6225 |  14.0 s
+epoch   6 | loss 0.7426 | val IoU 0.6268 |  14.1 s  *
+epoch   7 | loss 0.7080 | val IoU 0.3883 |  14.0 s
+epoch   8 | loss 0.7104 | val IoU 0.5986 |  14.0 s
+epoch   9 | loss 0.7905 | val IoU 0.6006 |  14.0 s
+epoch  10 | loss 0.6811 | val IoU 0.6088 |  14.1 s
+epoch  11 | loss 0.7191 | val IoU 0.6357 |  14.1 s  *
+epoch  12 | loss 0.6088 | val IoU 0.5956 |  14.0 s
+epoch  13 | loss 0.6845 | val IoU 0.5546 |  14.0 s
+epoch  14 | loss 0.6608 | val IoU 0.5791 |  14.0 s
+epoch  15 | loss 0.7001 | val IoU 0.5976 |  14.1 s
+epoch  16 | loss 0.6468 | val IoU 0.5332 |  14.0 s
+epoch  17 | loss 0.5873 | val IoU 0.6060 |  14.0 s
+epoch  18 | loss 0.5829 | val IoU 0.5748 |  14.1 s
+epoch  19 | loss 0.6208 | val IoU 0.6256 |  14.1 s
+epoch  20 | loss 0.6646 | val IoU 0.6335 |  14.1 s
+epoch  21 | loss 0.6974 | val IoU 0.5485 |  14.1 s
+epoch  22 | loss 0.6397 | val IoU 0.6369 |  14.1 s  *
+epoch  23 | loss 0.6265 | val IoU 0.6291 |  14.0 s
+epoch  24 | loss 0.6484 | val IoU 0.6014 |  14.1 s
+epoch  25 | loss 0.6368 | val IoU 0.5942 |  14.1 s
+epoch  26 | loss 0.5841 | val IoU 0.6140 |  14.1 s
+epoch  27 | loss 0.6183 | val IoU 0.6114 |  14.1 s
+epoch  28 | loss 0.5049 | val IoU 0.6083 |  14.1 s
+epoch  29 | loss 0.6096 | val IoU 0.5934 |  14.1 s
+epoch  30 | loss 0.6055 | val IoU 0.5690 |  14.1 s
+epoch  31 | loss 0.5349 | val IoU 0.5770 |  14.1 s
+epoch  32 | loss 0.6319 | val IoU 0.6132 |  14.1 s
+epoch  33 | loss 0.6430 | val IoU 0.5802 |  14.1 s
+epoch  34 | loss 0.5699 | val IoU 0.6345 |  14.1 s
+epoch  35 | loss 0.6006 | val IoU 0.6203 |  14.1 s
+epoch  36 | loss 0.5813 | val IoU 0.6174 |  14.1 s
+epoch  37 | loss 0.5521 | val IoU 0.5545 |  14.1 s
+epoch  38 | loss 0.5453 | val IoU 0.6230 |  14.1 s
+epoch  39 | loss 0.5923 | val IoU 0.6195 |  14.1 s
+epoch  40 | loss 0.5627 | val IoU 0.6416 |  14.1 s  *
+epoch  41 | loss 0.5530 | val IoU 0.6477 |  14.1 s  *
+epoch  42 | loss 0.5384 | val IoU 0.6123 |  14.1 s
+epoch  43 | loss 0.6041 | val IoU 0.6201 |  14.1 s
+epoch  44 | loss 0.5562 | val IoU 0.6272 |  14.1 s
+epoch  45 | loss 0.5808 | val IoU 0.6441 |  14.1 s
+epoch  46 | loss 0.5594 | val IoU 0.6442 |  14.1 s
+epoch  47 | loss 0.5820 | val IoU 0.6383 |  14.1 s
+epoch  48 | loss 0.5891 | val IoU 0.6235 |  14.1 s
+epoch  49 | loss 0.5065 | val IoU 0.6344 |  14.1 s
+epoch  50 | loss 0.5559 | val IoU 0.6309 |  14.1 s
+Best epoch 41 | valid IoU 0.648 | held-out Somalia IoU 0.253

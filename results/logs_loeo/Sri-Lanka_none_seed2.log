@@ -1,0 +1,52 @@
+held out: Sri-Lanka | none seed 2 on mps | 228 train, 80 valid, 42 held-out chips
+epoch   1 | loss 1.2409 | val IoU 0.5448 |  14.9 s  *
+epoch   2 | loss 1.0934 | val IoU 0.5649 |  13.9 s  *
+epoch   3 | loss 0.9533 | val IoU 0.5832 |  13.9 s  *
+epoch   4 | loss 0.8672 | val IoU 0.5846 |  13.9 s  *
+epoch   5 | loss 0.8116 | val IoU 0.6104 |  13.9 s  *
+epoch   6 | loss 0.7406 | val IoU 0.5843 |  13.9 s
+epoch   7 | loss 0.8048 | val IoU 0.5917 |  13.9 s
+epoch   8 | loss 0.7231 | val IoU 0.1466 |  13.9 s
+epoch   9 | loss 0.7630 | val IoU 0.5836 |  13.9 s
+epoch  10 | loss 0.7336 | val IoU 0.5914 |  13.9 s
+epoch  11 | loss 0.6825 | val IoU 0.5787 |  13.9 s
+epoch  12 | loss 0.6394 | val IoU 0.5810 |  13.9 s
+epoch  13 | loss 0.6301 | val IoU 0.6006 |  13.9 s
+epoch  14 | loss 0.6796 | val IoU 0.6110 |  14.0 s  *
+epoch  15 | loss 0.7020 | val IoU 0.6118 |  14.0 s  *
+epoch  16 | loss 0.7388 | val IoU 0.5139 |  13.9 s
+epoch  17 | loss 0.6567 | val IoU 0.6210 |  14.0 s  *
+epoch  18 | loss 0.6862 | val IoU 0.5316 |  13.9 s
+epoch  19 | loss 0.7066 | val IoU 0.6152 |  13.9 s
+epoch  20 | loss 0.6482 | val IoU 0.6118 |  13.9 s
+epoch  21 | loss 0.6102 | val IoU 0.6141 |  13.9 s
+epoch  22 | loss 0.6610 | val IoU 0.5566 |  13.9 s
+epoch  23 | loss 0.6128 | val IoU 0.5195 |  13.9 s
+epoch  24 | loss 0.6182 | val IoU 0.5639 |  13.9 s
+epoch  25 | loss 0.5888 | val IoU 0.6387 |  14.0 s  *
+epoch  26 | loss 0.6323 | val IoU 0.6299 |  13.9 s
+epoch  27 | loss 0.6230 | val IoU 0.6112 |  13.9 s
+epoch  28 | loss 0.6297 | val IoU 0.6305 |  13.9 s
+epoch  29 | loss 0.6131 | val IoU 0.6250 |  13.9 s
+epoch  30 | loss 0.5835 | val IoU 0.6453 |  14.0 s  *
+epoch  31 | loss 0.5822 | val IoU 0.6009 |  13.9 s
+epoch  32 | loss 0.5667 | val IoU 0.6039 |  13.9 s
+epoch  33 | loss 0.5639 | val IoU 0.4952 |  13.9 s
+epoch  34 | loss 0.5836 | val IoU 0.6338 |  13.9 s
+epoch  35 | loss 0.5930 | val IoU 0.6421 |  13.9 s
+epoch  36 | loss 0.5668 | val IoU 0.6218 |  13.9 s
+epoch  37 | loss 0.5365 | val IoU 0.6125 |  13.9 s
+epoch  38 | loss 0.5540 | val IoU 0.6500 |  14.0 s  *
+epoch  39 | loss 0.5597 | val IoU 0.6405 |  13.9 s
+epoch  40 | loss 0.5732 | val IoU 0.6390 |  13.9 s
+epoch  41 | loss 0.5200 | val IoU 0.6355 |  13.9 s
+epoch  42 | loss 0.5684 | val IoU 0.6344 |  13.9 s
+epoch  43 | loss 0.5289 | val IoU 0.6339 |  13.9 s
+epoch  44 | loss 0.5917 | val IoU 0.6368 |  13.9 s
+epoch  45 | loss 0.5214 | val IoU 0.6356 |  13.9 s
+epoch  46 | loss 0.5598 | val IoU 0.6331 |  13.9 s
+epoch  47 | loss 0.4989 | val IoU 0.6362 |  13.9 s
+epoch  48 | loss 0.5274 | val IoU 0.6402 |  13.9 s
+epoch  49 | loss 0.5842 | val IoU 0.6345 |  13.9 s
+epoch  50 | loss 0.5172 | val IoU 0.6312 |  14.0 s
+Best epoch 38 | valid IoU 0.650 | held-out Sri-Lanka IoU 0.457

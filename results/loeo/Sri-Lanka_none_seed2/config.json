@@ -1,0 +1,13 @@
+{
+  "event": "Sri-Lanka",
+  "condition": "none",
+  "seed": 2,
+  "epochs": 50,
+  "batch_size": 8,
+  "crop": 256,
+  "lr": 0.001,
+  "workers": 2,
+  "n_train": 228,
+  "n_valid": 80,
+  "n_held_out": 42
+}

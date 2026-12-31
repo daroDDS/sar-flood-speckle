@@ -1,0 +1,52 @@
+held out: Nigeria | none seed 2 on mps | 242 train, 85 valid, 18 held-out chips
+epoch   1 | loss 1.2530 | val IoU 0.5392 |  15.1 s  *
+epoch   2 | loss 1.0866 | val IoU 0.5442 |  14.1 s  *
+epoch   3 | loss 0.9616 | val IoU 0.5653 |  14.1 s  *
+epoch   4 | loss 0.9335 | val IoU 0.5787 |  14.1 s  *
+epoch   5 | loss 0.8541 | val IoU 0.5829 |  14.1 s  *
+epoch   6 | loss 0.7505 | val IoU 0.5171 |  14.1 s
+epoch   7 | loss 0.7916 | val IoU 0.3624 |  14.1 s
+epoch   8 | loss 0.7411 | val IoU 0.5998 |  14.2 s  *
+epoch   9 | loss 0.7543 | val IoU 0.5893 |  14.1 s
+epoch  10 | loss 0.6456 | val IoU 0.5305 |  14.1 s
+epoch  11 | loss 0.7436 | val IoU 0.5946 |  14.1 s
+epoch  12 | loss 0.6254 | val IoU 0.6053 |  14.2 s  *
+epoch  13 | loss 0.6802 | val IoU 0.5509 |  14.1 s
+epoch  14 | loss 0.6601 | val IoU 0.5922 |  14.1 s
+epoch  15 | loss 0.7245 | val IoU 0.4982 |  14.1 s
+epoch  16 | loss 0.6615 | val IoU 0.5966 |  14.1 s
+epoch  17 | loss 0.6953 | val IoU 0.5972 |  14.1 s
+epoch  18 | loss 0.6460 | val IoU 0.5743 |  14.1 s
+epoch  19 | loss 0.6991 | val IoU 0.6042 |  14.1 s
+epoch  20 | loss 0.5964 | val IoU 0.5742 |  14.1 s
+epoch  21 | loss 0.6471 | val IoU 0.6146 |  14.2 s  *
+epoch  22 | loss 0.6269 | val IoU 0.5808 |  14.1 s
+epoch  23 | loss 0.6753 | val IoU 0.6114 |  14.1 s
+epoch  24 | loss 0.6365 | val IoU 0.4950 |  14.1 s
+epoch  25 | loss 0.7429 | val IoU 0.5701 |  14.1 s
+epoch  26 | loss 0.6892 | val IoU 0.5908 |  14.1 s
+epoch  27 | loss 0.6720 | val IoU 0.6092 |  14.1 s
+epoch  28 | loss 0.6279 | val IoU 0.5785 |  14.1 s
+epoch  29 | loss 0.7117 | val IoU 0.5814 |  14.1 s
+epoch  30 | loss 0.6702 | val IoU 0.5893 |  14.1 s
+epoch  31 | loss 0.6304 | val IoU 0.6041 |  14.1 s
+epoch  32 | loss 0.6647 | val IoU 0.5898 |  14.1 s
+epoch  33 | loss 0.6009 | val IoU 0.5698 |  14.1 s
+epoch  34 | loss 0.5976 | val IoU 0.6130 |  14.1 s
+epoch  35 | loss 0.6527 | val IoU 0.5162 |  14.1 s
+epoch  36 | loss 0.5487 | val IoU 0.6114 |  14.1 s
+epoch  37 | loss 0.5974 | val IoU 0.5651 |  14.1 s
+epoch  38 | loss 0.6108 | val IoU 0.6089 |  14.1 s
+epoch  39 | loss 0.5987 | val IoU 0.5848 |  14.1 s
+epoch  40 | loss 0.5949 | val IoU 0.6129 |  14.1 s
+epoch  41 | loss 0.5868 | val IoU 0.6087 |  14.1 s
+epoch  42 | loss 0.5868 | val IoU 0.5920 |  14.1 s
+epoch  43 | loss 0.5828 | val IoU 0.5990 |  14.1 s
+epoch  44 | loss 0.5461 | val IoU 0.5993 |  14.1 s
+epoch  45 | loss 0.6299 | val IoU 0.5620 |  14.1 s
+epoch  46 | loss 0.5726 | val IoU 0.5732 |  14.1 s
+epoch  47 | loss 0.5784 | val IoU 0.5808 |  14.1 s
+epoch  48 | loss 0.6264 | val IoU 0.5275 |  14.1 s
+epoch  49 | loss 0.6015 | val IoU 0.5200 |  14.1 s
+epoch  50 | loss 0.5690 | val IoU 0.5531 |  14.1 s
+Best epoch 21 | valid IoU 0.615 | held-out Nigeria IoU 0.741

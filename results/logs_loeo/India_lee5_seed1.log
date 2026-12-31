@@ -1,0 +1,52 @@
+held out: India | lee5 seed 1 on mps | 212 train, 75 valid, 68 held-out chips
+epoch   1 | loss 1.1868 | val IoU 0.5225 |  14.7 s  *
+epoch   2 | loss 1.0287 | val IoU 0.5437 |  13.8 s  *
+epoch   3 | loss 0.9820 | val IoU 0.5803 |  13.7 s  *
+epoch   4 | loss 0.8373 | val IoU 0.6147 |  13.7 s  *
+epoch   5 | loss 0.8036 | val IoU 0.4990 |  13.7 s
+epoch   6 | loss 0.7167 | val IoU 0.5600 |  13.7 s
+epoch   7 | loss 0.7079 | val IoU 0.5790 |  13.7 s
+epoch   8 | loss 0.7253 | val IoU 0.5749 |  13.7 s
+epoch   9 | loss 0.6687 | val IoU 0.5412 |  13.7 s
+epoch  10 | loss 0.7597 | val IoU 0.6029 |  13.7 s
+epoch  11 | loss 0.7219 | val IoU 0.5549 |  13.7 s
+epoch  12 | loss 0.6510 | val IoU 0.6034 |  13.7 s
+epoch  13 | loss 0.6194 | val IoU 0.5764 |  13.7 s
+epoch  14 | loss 0.7017 | val IoU 0.5503 |  13.7 s
+epoch  15 | loss 0.6469 | val IoU 0.6085 |  13.7 s
+epoch  16 | loss 0.5983 | val IoU 0.5803 |  13.7 s
+epoch  17 | loss 0.6181 | val IoU 0.5526 |  13.7 s
+epoch  18 | loss 0.6437 | val IoU 0.6021 |  13.7 s
+epoch  19 | loss 0.6002 | val IoU 0.6139 |  13.7 s
+epoch  20 | loss 0.5981 | val IoU 0.5873 |  13.7 s
+epoch  21 | loss 0.7985 | val IoU 0.5806 |  13.7 s
+epoch  22 | loss 0.6155 | val IoU 0.5917 |  13.7 s
+epoch  23 | loss 0.6144 | val IoU 0.5524 |  13.7 s
+epoch  24 | loss 0.5815 | val IoU 0.6160 |  13.8 s  *
+epoch  25 | loss 0.6155 | val IoU 0.5750 |  13.7 s
+epoch  26 | loss 0.5652 | val IoU 0.6190 |  13.8 s  *
+epoch  27 | loss 0.6660 | val IoU 0.5861 |  13.7 s
+epoch  28 | loss 0.5650 | val IoU 0.5704 |  13.7 s
+epoch  29 | loss 0.6381 | val IoU 0.5986 |  13.7 s
+epoch  30 | loss 0.5249 | val IoU 0.6015 |  13.7 s
+epoch  31 | loss 0.6712 | val IoU 0.5578 |  13.7 s
+epoch  32 | loss 0.5292 | val IoU 0.5879 |  13.7 s
+epoch  33 | loss 0.5553 | val IoU 0.5820 |  13.7 s
+epoch  34 | loss 0.6032 | val IoU 0.6284 |  13.8 s  *
+epoch  35 | loss 0.6124 | val IoU 0.5998 |  13.7 s
+epoch  36 | loss 0.5149 | val IoU 0.6012 |  13.7 s
+epoch  37 | loss 0.6654 | val IoU 0.6054 |  13.7 s
+epoch  38 | loss 0.6592 | val IoU 0.5881 |  13.8 s
+epoch  39 | loss 0.6184 | val IoU 0.6115 |  13.7 s
+epoch  40 | loss 0.5900 | val IoU 0.5939 |  13.7 s
+epoch  41 | loss 0.5055 | val IoU 0.5879 |  13.7 s
+epoch  42 | loss 0.5309 | val IoU 0.5642 |  13.7 s
+epoch  43 | loss 0.6471 | val IoU 0.6038 |  13.7 s
+epoch  44 | loss 0.5302 | val IoU 0.6099 |  13.8 s
+epoch  45 | loss 0.5577 | val IoU 0.5759 |  13.7 s
+epoch  46 | loss 0.5985 | val IoU 0.5791 |  13.7 s
+epoch  47 | loss 0.5865 | val IoU 0.5913 |  13.7 s
+epoch  48 | loss 0.5522 | val IoU 0.5950 |  13.7 s
+epoch  49 | loss 0.5279 | val IoU 0.5951 |  13.7 s
+epoch  50 | loss 0.5457 | val IoU 0.5947 |  13.7 s
+Best epoch 34 | valid IoU 0.628 | held-out India IoU 0.533

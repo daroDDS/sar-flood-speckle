@@ -1,0 +1,52 @@
+held out: USA | none seed 1 on mps | 211 train, 75 valid, 69 held-out chips
+epoch   1 | loss 1.2240 | val IoU 0.5148 |  14.7 s  *
+epoch   2 | loss 1.0090 | val IoU 0.5543 |  13.8 s  *
+epoch   3 | loss 0.8263 | val IoU 0.5909 |  13.7 s  *
+epoch   4 | loss 0.8260 | val IoU 0.6004 |  13.7 s  *
+epoch   5 | loss 0.7980 | val IoU 0.5959 |  13.7 s
+epoch   6 | loss 0.7588 | val IoU 0.6135 |  13.7 s  *
+epoch   7 | loss 0.7331 | val IoU 0.6123 |  13.7 s
+epoch   8 | loss 0.8232 | val IoU 0.5662 |  13.7 s
+epoch   9 | loss 0.7858 | val IoU 0.5837 |  13.7 s
+epoch  10 | loss 0.7247 | val IoU 0.6094 |  13.7 s
+epoch  11 | loss 0.7301 | val IoU 0.5694 |  13.7 s
+epoch  12 | loss 0.6465 | val IoU 0.6179 |  13.7 s  *
+epoch  13 | loss 0.7120 | val IoU 0.5830 |  13.7 s
+epoch  14 | loss 0.7387 | val IoU 0.6141 |  13.7 s
+epoch  15 | loss 0.6779 | val IoU 0.6044 |  13.7 s
+epoch  16 | loss 0.7187 | val IoU 0.5985 |  13.7 s
+epoch  17 | loss 0.6414 | val IoU 0.6081 |  13.7 s
+epoch  18 | loss 0.7232 | val IoU 0.5915 |  13.7 s
+epoch  19 | loss 0.6503 | val IoU 0.6227 |  13.8 s  *
+epoch  20 | loss 0.6611 | val IoU 0.6198 |  13.7 s
+epoch  21 | loss 0.6520 | val IoU 0.6275 |  13.7 s  *
+epoch  22 | loss 0.6068 | val IoU 0.6207 |  13.7 s
+epoch  23 | loss 0.6787 | val IoU 0.6223 |  13.7 s
+epoch  24 | loss 0.7337 | val IoU 0.5752 |  13.7 s
+epoch  25 | loss 0.7416 | val IoU 0.6124 |  13.7 s
+epoch  26 | loss 0.5684 | val IoU 0.5905 |  13.7 s
+epoch  27 | loss 0.6602 | val IoU 0.6158 |  13.7 s
+epoch  28 | loss 0.6640 | val IoU 0.6065 |  13.7 s
+epoch  29 | loss 0.6027 | val IoU 0.6374 |  13.8 s  *
+epoch  30 | loss 0.6778 | val IoU 0.6176 |  13.7 s
+epoch  31 | loss 0.5970 | val IoU 0.6106 |  13.7 s
+epoch  32 | loss 0.5939 | val IoU 0.6309 |  13.7 s
+epoch  33 | loss 0.6273 | val IoU 0.6280 |  13.7 s
+epoch  34 | loss 0.5710 | val IoU 0.5939 |  13.7 s
+epoch  35 | loss 0.5488 | val IoU 0.6197 |  13.7 s
+epoch  36 | loss 0.5801 | val IoU 0.6281 |  13.7 s
+epoch  37 | loss 0.5814 | val IoU 0.6026 |  13.7 s
+epoch  38 | loss 0.5738 | val IoU 0.6161 |  13.7 s
+epoch  39 | loss 0.6496 | val IoU 0.5861 |  13.7 s
+epoch  40 | loss 0.5857 | val IoU 0.6133 |  13.7 s
+epoch  41 | loss 0.5640 | val IoU 0.6188 |  13.7 s
+epoch  42 | loss 0.5759 | val IoU 0.6287 |  13.7 s
+epoch  43 | loss 0.5426 | val IoU 0.6239 |  13.7 s
+epoch  44 | loss 0.6164 | val IoU 0.6093 |  13.7 s
+epoch  45 | loss 0.5357 | val IoU 0.6240 |  13.7 s
+epoch  46 | loss 0.5789 | val IoU 0.6201 |  13.7 s
+epoch  47 | loss 0.5981 | val IoU 0.6242 |  13.7 s
+epoch  48 | loss 0.5579 | val IoU 0.6141 |  13.7 s
+epoch  49 | loss 0.5663 | val IoU 0.6138 |  13.7 s
+epoch  50 | loss 0.6290 | val IoU 0.6167 |  13.7 s
+Best epoch 29 | valid IoU 0.637 | held-out USA IoU 0.505
