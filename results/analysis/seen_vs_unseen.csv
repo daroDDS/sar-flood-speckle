@@ -1,0 +1,13 @@
+models,region,condition,iou_none,diff,low,high
+seen,all,lee5,0.663,-0.0013,-0.0141,0.0106
+seen,all,gaussian5,0.663,-0.0009,-0.0172,0.014
+seen,edge,lee5,0.4237,-0.0103,-0.028,0.0039
+seen,edge,gaussian5,0.4237,-0.0226,-0.0452,-0.0055
+seen,interior,lee5,0.7595,0.0032,-0.0151,0.0227
+seen,interior,gaussian5,0.7595,0.0103,-0.0105,0.0342
+unseen,all,lee5,0.6356,-0.0107,-0.033,0.0115
+unseen,all,gaussian5,0.6356,0.0075,-0.0095,0.0306
+unseen,edge,lee5,0.4095,-0.0038,-0.0154,0.0105
+unseen,edge,gaussian5,0.4095,0.002,-0.0117,0.0153
+unseen,interior,lee5,0.7243,-0.0163,-0.0529,0.0148
+unseen,interior,gaussian5,0.7243,0.0103,-0.0141,0.042
